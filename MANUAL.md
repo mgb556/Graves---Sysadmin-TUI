@@ -1,9 +1,8 @@
-# cliprototype manual
+# Graves manual
 
 ## purpose
 
-`cliprototype` is a local terminal application for managing an authorized admin store on disk.
-It does not implement remote execution or networking.
+`Graves` is a local terminal application for managing an authorized admin store on disk.
 
 The application persists three local data sets:
 
